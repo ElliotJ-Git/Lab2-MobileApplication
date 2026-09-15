@@ -1,0 +1,161 @@
+{"_e":"root:init","_t":1789063319242,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1789063319243,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1789063319248,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1789063319730,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1789063320410,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1789063320925,"plugins":[]}
+{"_e":"metro:instantiate","_t":1789063326163,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1789063387209,"id":"4","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789063387210,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789063387214,"id":"4","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789063388213,"id":"4","progress":0.010000000000000002,"total":1,"current":1}
+{"_e":"metro:bundling:progress","_t":1789063388314,"id":"4","progress":0.04000000000000001,"total":3,"current":2}
+{"_e":"metro:bundling:progress","_t":1789063388427,"id":"4","progress":0.04000000000000001,"total":16,"current":3}
+{"_e":"metro:bundling:progress","_t":1789063388532,"id":"4","progress":0.08163265306122448,"total":21,"current":6}
+{"_e":"metro:bundling:progress","_t":1789063388677,"id":"4","progress":0.12098298676748581,"total":23,"current":8}
+{"_e":"metro:bundling:progress","_t":1789063388730,"id":"4","progress":0.15311909262759926,"total":23,"current":9}
+{"_e":"metro:bundling:progress","_t":1789063388832,"id":"4","progress":0.18367346938775508,"total":28,"current":12}
+{"_e":"metro:bundling:progress","_t":1789063388958,"id":"4","progress":0.21556122448979592,"total":28,"current":13}
+{"_e":"metro:bundling:progress","_t":1789063389818,"id":"4","progress":0.25,"total":28,"current":14}
+{"_e":"metro:bundling:progress","_t":1789063389918,"id":"4","progress":0.25,"total":65,"current":31}
+{"_e":"metro:bundling:progress","_t":1789063390018,"id":"4","progress":0.7213360855695251,"total":73,"current":62}
+{"_e":"metro:bundling:progress","_t":1789063390126,"id":"4","progress":0.7213360855695251,"total":112,"current":75}
+{"_e":"metro:bundling:progress","_t":1789063390227,"id":"4","progress":0.7213360855695251,"total":224,"current":91}
+{"_e":"metro:bundling:progress","_t":1789063390327,"id":"4","progress":0.7213360855695251,"total":247,"current":115}
+{"_e":"metro:bundling:progress","_t":1789063390427,"id":"4","progress":0.7213360855695251,"total":290,"current":133}
+{"_e":"metro:bundling:progress","_t":1789063390528,"id":"4","progress":0.7213360855695251,"total":310,"current":155}
+{"_e":"metro:bundling:progress","_t":1789063390649,"id":"4","progress":0.7213360855695251,"total":335,"current":176}
+{"_e":"metro:bundling:progress","_t":1789063390749,"id":"4","progress":0.7213360855695251,"total":373,"current":220}
+{"_e":"metro:bundling:progress","_t":1789063390849,"id":"4","progress":0.7213360855695251,"total":439,"current":270}
+{"_e":"metro:bundling:progress","_t":1789063390951,"id":"4","progress":0.7213360855695251,"total":487,"current":319}
+{"_e":"metro:bundling:progress","_t":1789063391052,"id":"4","progress":0.7213360855695251,"total":529,"current":383}
+{"_e":"metro:bundling:progress","_t":1789063391153,"id":"4","progress":0.7213360855695251,"total":575,"current":427}
+{"_e":"metro:bundling:progress","_t":1789063391253,"id":"4","progress":0.7213360855695251,"total":597,"current":478}
+{"_e":"metro:bundling:progress","_t":1789063391354,"id":"4","progress":0.7713173595884635,"total":616,"current":541}
+{"_e":"metro:bundling:progress","_t":1789063391455,"id":"4","progress":0.8455875767496939,"total":634,"current":583}
+{"_e":"metro:bundling:progress","_t":1789063391561,"id":"4","progress":0.8815919818192414,"total":655,"current":615}
+{"_e":"metro:bundling:progress","_t":1789063391661,"id":"4","progress":0.9393645565483614,"total":682,"current":661}
+{"_e":"metro:bundling:progress","_t":1789063391777,"id":"4","progress":0.9884893045066205,"total":693,"current":689}
+{"_e":"metro:bundling:progress","_t":1789063391877,"id":"4","progress":0.9942446162662258,"total":694,"current":692}
+{"_e":"metro:bundling:progress","_t":1789063392819,"id":"4","progress":0.9971202318763547,"total":694,"current":693}
+{"_e":"metro:bundling:progress","_t":1789063392919,"id":"4","progress":0.9971202318763547,"total":707,"current":704}
+{"_e":"metro:bundling:progress","_t":1789063393023,"id":"4","progress":0.999,"total":708,"current":708}
+{"_e":"metro:bundling:done","_t":1789063393283,"id":"4","total":708,"ms":6073.1463}
+{"_e":"root:init","_t":1789063477202,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1789063477203,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1789063477207,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1789063477689,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1789063478314,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1789063478799,"plugins":[]}
+{"_e":"metro:instantiate","_t":1789063483500,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1789063736982,"id":"2","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789063736982,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1789063738672,"id":"2","total":1,"ms":1689.4564}
+{"_e":"metro:server_log","_t":1789103902516,"level":"error","data":["[timeout] connection terminated with Device for app='%s' on device='%s' after not responding for %s seconds.","host.exp.exponent","Pixel 9 - 17 - API 37","60"]}
+{"_e":"metro:server_log","_t":1789103902517,"level":"error","data":["[timeout] connection terminated with Device for app='%s' on device='%s' after not responding for %s seconds.","host.exp.exponent","Pixel 9 - 17 - API 37","60"]}
+{"_e":"root:init","_t":1789488177002,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1789488177004,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1789488177010,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1789488177873,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1789488179103,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1789488179729,"plugins":[]}
+{"_e":"metro:instantiate","_t":1789488185021,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"root:init","_t":1789488276295,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1789488276296,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1789488276300,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1789488276757,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1789488277374,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1789488277718,"plugins":[]}
+{"_e":"metro:instantiate","_t":1789488282114,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1789488300799,"id":"3","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789488300800,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789488300805,"id":"3","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789488300905,"id":"3","progress":0.09444378346222486,"total":205,"current":63}
+{"_e":"metro:bundling:progress","_t":1789488301005,"id":"3","progress":0.2742079072315559,"total":296,"current":155}
+{"_e":"metro:bundling:progress","_t":1789488301105,"id":"3","progress":0.4234875612292432,"total":461,"current":300}
+{"_e":"metro:bundling:progress","_t":1789488301205,"id":"3","progress":0.6518229302449691,"total":571,"current":461}
+{"_e":"metro:bundling:progress","_t":1789488301305,"id":"3","progress":0.8646224103363778,"total":670,"current":623}
+{"_e":"metro:bundling:progress","_t":1789488301409,"id":"3","progress":0.9913731531696136,"total":694,"current":691}
+{"_e":"metro:bundling:progress","_t":1789488301516,"id":"3","progress":0.9971691450858285,"total":706,"current":705}
+{"_e":"metro:bundling:progress","_t":1789488302408,"id":"3","progress":0.999,"total":706,"current":706}
+{"_e":"metro:bundling:done","_t":1789488302495,"id":"3","total":706,"ms":1695.4389}
+{"_e":"root:init","_t":1789500450824,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1789500450826,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1789500450833,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1789500451681,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1789500452881,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1789500453466,"plugins":[]}
+{"_e":"metro:instantiate","_t":1789500458661,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1789500470462,"id":"2","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789500470463,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789500470474,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789500470574,"id":"2","progress":0.09652182109529643,"total":206,"current":64}
+{"_e":"metro:bundling:progress","_t":1789500470674,"id":"2","progress":0.37302715910911716,"total":316,"current":193}
+{"_e":"metro:bundling:progress","_t":1789500470774,"id":"2","progress":0.456314035818409,"total":490,"current":331}
+{"_e":"metro:bundling:progress","_t":1789500470874,"id":"2","progress":0.6986810046924968,"total":591,"current":494}
+{"_e":"metro:bundling:progress","_t":1789500470974,"id":"2","progress":0.87890625,"total":672,"current":630}
+{"_e":"metro:bundling:progress","_t":1789500471076,"id":"2","progress":0.9914102044219025,"total":697,"current":694}
+{"_e":"metro:bundling:progress","_t":1789500471179,"id":"2","progress":0.9971691450858285,"total":706,"current":705}
+{"_e":"metro:bundling:progress","_t":1789500472146,"id":"2","progress":0.999,"total":706,"current":706}
+{"_e":"metro:bundling:done","_t":1789500472225,"id":"2","total":706,"ms":1762.958}
+{"_e":"metro:bundling:failed","_t":1789500854388,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\App.js: Unexpected token, expected \",\" (50:1)\n\n  48 |     backgroundColor: 'blue',\n  49 |   },\n> 50 | });\n     |  ^\n  51 |\n  52 |","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789500854567,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\App.js: Unexpected token, expected \",\" (50:1)\n\n  48 |     backgroundColor: 'blue',\n  49 |   },\n> 50 | });\n     |  ^\n  51 |\n  52 |","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789500854693,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\App.js: Unexpected token, expected \",\" (50:1)\n\n  48 |     backgroundColor: 'blue',\n  49 |   },\n> 50 | });\n     |  ^\n  51 |\n  52 |","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789501399343,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\App.js: Unexpected token (33:14)\n\n  31 |   },\n  32 |   userIcon: {\n> 33 |     fontSize: ,\n     |               ^\n  34 |     backgroundColor: 'red',,\n  35 |     paddingHorizontal: 10,\n  36 |     borderRadius: 30,","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789501403436,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\App.js: Unexpected token (33:14)\n\n  31 |   },\n  32 |   userIcon: {\n> 33 |     fontSize: ,\n     |               ^\n  34 |     backgroundColor: 'red',\n  35 |     paddingHorizontal: 10,\n  36 |     borderRadius: 30,","importStack":null,"filename":"App.js","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:started","_t":1789502140115,"id":"7","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789502140116,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789502140116,"id":"7","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1789502140145,"id":"7","total":1,"ms":29.0422}
+{"_e":"metro:client_log","_t":1789502243009,"level":"error","data":["[ReferenceError: Property 'text' doesn't exist]"]}
+{"_e":"root:init","_t":1789503983749,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1789503983752,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1789503983757,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1789503984603,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1789503985829,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1789503986449,"plugins":[]}
+{"_e":"metro:instantiate","_t":1789503991193,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1789503997890,"id":"1","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789503997890,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789503997895,"id":"1","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1789503997994,"id":"1","progress":0.09672397609944829,"total":209,"current":65}
+{"_e":"metro:bundling:progress","_t":1789503998094,"id":"1","progress":0.3783996258296927,"total":317,"current":195}
+{"_e":"metro:bundling:progress","_t":1789503998194,"id":"1","progress":0.4616325767429761,"total":496,"current":337}
+{"_e":"metro:bundling:progress","_t":1789503998294,"id":"1","progress":0.7258591585872577,"total":608,"current":518}
+{"_e":"metro:bundling:progress","_t":1789503998394,"id":"1","progress":0.9173568603022657,"total":687,"current":658}
+{"_e":"metro:bundling:progress","_t":1789503998506,"id":"1","progress":0.9971691450858285,"total":706,"current":705}
+{"_e":"metro:bundling:progress","_t":1789503999543,"id":"1","progress":0.999,"total":706,"current":706}
+{"_e":"metro:bundling:done","_t":1789503999645,"id":"1","total":706,"ms":1755.4527}
+{"_e":"metro:bundling:started","_t":1789504001012,"id":"2","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1789504001012,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1789504001036,"id":"2","total":1,"ms":24.1702}
+{"_e":"metro:client_log","_t":1789504121255,"level":"error","data":["[ReferenceError: Property 'fill' doesn't exist]"]}
+{"_e":"metro:bundling:failed","_t":1789504136370,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\latestListenList.jsx: Unexpected token (66:11)\n\n  64 |   },\n  65 |   latestListenIcon: {\n> 66 |     width: ,\n     |            ^\n  67 |     height: '100%',\n  68 |     borderRadius: 10,\n  69 |     marginBottom: 5,","importStack":null,"filename":"components\\latestListenList.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789504136684,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\latestListenList.jsx: Unexpected token (66:11)\n\n  64 |   },\n  65 |   latestListenIcon: {\n> 66 |     width: ,\n     |            ^\n  67 |     height: '100%',\n  68 |     borderRadius: 10,\n  69 |     marginBottom: 5,","importStack":null,"filename":"components\\latestListenList.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1789504182390,"level":"error","data":["[ReferenceError: Property 'wrap' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789504512205,"level":"error","data":["[Invariant Violation: The title prop of a Button must be a string]"]}
+{"_e":"metro:client_log","_t":1789504591442,"level":"error","data":["[Invariant Violation: The title prop of a Button must be a string]"]}
+{"_e":"metro:client_log","_t":1789504643340,"level":"error","data":["[Invariant Violation: The title prop of a Button must be a string]"]}
+{"_e":"metro:client_log","_t":1789504681319,"level":"error","data":["[Invariant Violation: The title prop of a Button must be a string]"]}
+{"_e":"metro:client_log","_t":1789504911414,"level":"error","data":["[Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: undefined. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.\n\nCheck the render method of `App`.]"]}
+{"_e":"metro:client_log","_t":1789504929573,"level":"error","data":["[ReferenceError: Property 'View' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789504944258,"level":"error","data":["[ReferenceError: Property 'View' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789504953257,"level":"error","data":["[ReferenceError: Property 'View' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789504975047,"level":"error","data":["[ReferenceError: Property 'View' doesn't exist]"]}
+{"_e":"metro:bundling:failed","_t":1789505140334,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Unexpected token, expected \",\" (24:1)\n\n  22 |     flexDirection: 'row',\n  23 |     },\n> 24 | });\n     |  ^","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789505645594,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Unexpected token, expected \",\" (36:1)\n\n  34 |     textAlign: 'left',\n  35 |     textAlignVertical: 'top',\n> 36 | });\n     |  ^","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789505705738,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Unexpected token, expected \",\" (47:1)\n\n  45 |     color: 'white',\n  46 |     },\n> 47 | });\n     |  ^","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789505732914,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Expected corresponding JSX closing tag for <View>. (10:12)\n\n   8 |             <Text weeklySoundtrackIcon style={styles.weeklySoundtrackIcon}></Text>\n   9 |\n> 10 |             </Text>\n     |             ^\n  11 |         </View>\n  12 |     </View>\n  13 |   );","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:bundling:failed","_t":1789505737146,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Expected corresponding JSX closing tag for <View>. (10:12)\n\n   8 |             <Text style={styles.weeklySoundtrackIcon}></Text>\n   9 |\n> 10 |             </Text>\n     |             ^\n  11 |         </View>\n  12 |     </View>\n  13 |   );","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1789505878900,"level":"error","data":["[ReferenceError: Property 'index' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789505887020,"level":"error","data":["[ReferenceError: Property 'index' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789505895724,"level":"error","data":["[ReferenceError: Property 'index' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789505903481,"level":"error","data":["[ReferenceError: Property 'item' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789505915200,"level":"error","data":["[ReferenceError: Property 'item' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789505920391,"level":"error","data":["[ReferenceError: Property 'weeklySoundtracks' doesn't exist]"]}
+{"_e":"metro:bundling:failed","_t":1789505947631,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Unexpected token, expected \"}\" (21:19)\n\n  19 |\n  20 | const styles = StyleSheet.create({\n> 21 |     weeklyContainer: {\n     |                    ^\n  22 |         marginTop: 140,\n  23 |         height: '40%',\n  24 |         flexDirection: 'column',","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1789505995888,"level":"error","data":["[ReferenceError: Property 'weeklySoundtracks' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789506005415,"level":"error","data":["[ReferenceError: Property 'weeklySoundtracks' doesn't exist]"]}
+{"_e":"metro:client_log","_t":1789506040942,"level":"error","data":["[TypeError: undefined is not a function]"]}
+{"_e":"metro:bundling:failed","_t":1789506106274,"id":null,"message":"SyntaxError: C:\\Users\\ellio\\Desktop\\Mobile App Projects\\first-project-test\\components\\weeklySoundtracks.jsx: Expected corresponding JSX closing tag for <View>. (23:4)\n\n  21 |             Lorem ipsum dolor sit amet, consectetur adipiscing elit. \n  22 |         </Text>\n> 23 |     </>\n     |     ^\n  24 |     );}\n  25 |     \n  26 |","importStack":null,"filename":"components\\weeklySoundtracks.jsx","targetModuleName":null,"originModulePath":null}
+{"_e":"metro:client_log","_t":1789506192565,"level":"error","data":["[Invariant Violation: The title prop of a Button must be a string]"]}
