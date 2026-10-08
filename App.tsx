@@ -1,11 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View, Button, Image} from 'react-native';
+import { StyleSheet, Text, View, SafeAreaView, Button} from 'react-native';
 import { LatestListenList } from './components/latestListenList';
 import { WeeklySoundtracks } from './components/weeklySoundtracks';
 
 export default function App() {
   return (
-    <View style={styles.container}>
+    <SafeAreaView style={styles.container}>
       <View style={styles.buttonContainer}>
         <Text style={styles.userIcon}></Text>
         <Text style={styles.selectedButton}>All</Text>
@@ -17,7 +17,7 @@ export default function App() {
       <WeeklySoundtracks/>
       <StatusBar style="auto" />
       <Button onPress={() => alert('Alert Button pressed')} title="Alert" />
-    </View>
+    </SafeAreaView>
   );
 }
 

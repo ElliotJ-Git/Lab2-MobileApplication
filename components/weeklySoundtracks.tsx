@@ -1,19 +1,30 @@
 import {View, Text, StyleSheet } from 'react-native';
 
+type WeeklySoundtrackItem = {
+  key: number;
+  color: string;
+};
+
+const weeklySoundtracks: WeeklySoundtrackItem[] = [
+    { key: 1, color: '#FDE54F' },
+    { key: 2, color: '#255CAF' },
+    { key: 3, color: '#7564E8' },
+];
+
 export function WeeklySoundtracks() {
   return (
     <View style={styles.weeklyContainer}>
         <Text style={styles.weeklySoundtracksTitle}> Soundtrack your Tuesday afternoon </Text>
         <View style={styles.weeklySoundtracksContainer}>
-            {weeklySoundtracks.map((item, index) => (
-                <WeeklySoundtrack key={index} color={item.color} />
+            {weeklySoundtracks.map((item) => (
+                <WeeklySoundtrack key={item.key} color={item.color} />
             ))}
         </View>
     </View>
   );
 }
 
-function WeeklySoundtrack({ color }) {
+function WeeklySoundtrack({ color }: WeeklySoundtrackItem) {
   return (
     <View style={styles.soundtrackContainer}>
         <Text style={[styles.weeklySoundtrackIcon, { backgroundColor: color }]}></Text>
@@ -22,13 +33,6 @@ function WeeklySoundtrack({ color }) {
         </Text>
     </View>
     );}
-    
-
-const weeklySoundtracks = [
-    { color: '#FDE54F' },
-    { color: '#255CAF' },
-    { color: '#7564E8' },
-];
 
 const styles = StyleSheet.create({
     weeklyContainer: {
@@ -36,7 +40,7 @@ const styles = StyleSheet.create({
         height: '40%',
         flexDirection: 'column',
         width: '100%',
-        alignItems: 'left',
+        alignItems: 'flex-start',
     },
     weeklySoundtracksTitle: {
         fontSize: 20,
@@ -61,7 +65,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     textAlign: 'left',
     textAlignVertical: 'top',
-    overflow: 'wrap',
+    flexWrap: 'wrap',
     color: 'white',
     },
 });

@@ -1,36 +1,41 @@
 import {View, Text, StyleSheet } from 'react-native';
 
+type LatestListenItem = {
+  key: number;
+  title: string;
+  color: string;
+};
+
+const LatestListenData: LatestListenItem[] = [
+  { key: 1, title: 'SPIT IN MY FACE! Radio', color: '#FDE54F' },
+  { key: 2, title: 'daylist', color: '#255CAF' },
+  { key: 3, title: 'Liked Songs', color: '#7564E8' },
+  { key: 4, title: 'Another Dance Radio', color: '#96EFB5' },
+  { key: 5, title: 'Cinder >:)', color: '#743514' },
+  { key: 6, title: 'PHTHALO', color: '#003226' },
+  { key: 7, title: 'Chill Out Dude', color: '#FEA4C0' },
+  { key: 8, title: 'Cobalt', color: '#85945D' },
+];
+
 export function LatestListenList() {
   return (
     <View style={styles.latestListenContainer}>
-      {LatestListenData.map((item, index) => (
-        <LatestListen key={index} title={item.title} color={item.color} />
+      {LatestListenData.map((item) => (
+        <LatestListen key={item.key} title={item.title} color={item.color} />
       ))}
     </View>
   );
 }
 
-function LatestListen({ title, color }) {
+function LatestListen({ title, color }: LatestListenItem) {
   return (
     <View style={[styles.latestListenFormat]}>
-      <Text style={[styles.latestListenIcon, { backgroundColor: color }]}></Text>
-      <Text style={[styles.latestListen]}>
-        {title}
-      </Text>
+      <View style={[styles.latestListenIcon, { backgroundColor: color }]}/>
+      <Text style={[styles.latestListen]}> {title} </Text>
     </View>
   );
 }
 
-const LatestListenData = [
-  { title: 'SPIT IN MY FACE! Radio', color: '#FDE54F' },
-  { title: 'daylist', color: '#255CAF' },
-  { title: 'Liked Songs', color: '#7564E8' },
-  { title: 'Another Dance Radio', color: '#96EFB5' },
-  { title: 'Cinder >:)', color: '#743514' },
-  { title: 'PHTHALO', color: '#003226' },
-  { title: 'Chill Out Dude', color: '#FEA4C0' },
-  { title: 'Cobalt', color: '#85945D' },
-];
 
 const styles = StyleSheet.create({
     latestListenContainer: {
@@ -44,7 +49,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     textAlign: 'center',
     textAlignVertical: 'center',
-    overflow: 'wrap',
+    flexWrap: 'wrap',
     color: 'white',
     backgroundColor: '#333333',
     borderRadius: 10,
