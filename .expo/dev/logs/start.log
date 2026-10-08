@@ -259,3 +259,12 @@
 {"_e":"metro:bundling:progress","_t":1791496840742,"id":"2","progress":0.999,"total":710,"current":709}
 {"_e":"metro:bundling:progress","_t":1791496841714,"id":"2","progress":0.999,"total":710,"current":710}
 {"_e":"metro:bundling:done","_t":1791496841799,"id":"2","total":710,"ms":2866.9977}
+{"_e":"metro:bundling:started","_t":1791503103293,"id":"6","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1791503103293,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1791503103295,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1791503103395,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1791503103495,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1791503103595,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:progress","_t":1791503103695,"id":"6","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1791503103815,"id":"6","total":1,"ms":521.7235}
+{"_e":"metro:client_log","_t":1791503105240,"level":"warn","data":["SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/AppAndFlow/react-native-safe-area-context"]}
