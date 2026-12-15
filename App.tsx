@@ -1,63 +1,104 @@
+//Imports
+import React from 'react';
+import { StyleSheet } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View, SafeAreaView, Button, Alert} from 'react-native';
-import { LatestListenList } from './components/latestListenList';
-import { WeeklySoundtracks } from './components/weeklySoundtracks';
+import { NavigationContainer, DarkTheme } from '@react-navigation/native';
+import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
+import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
 
-export default function App() {
+import { colors } from './theme';
+
+// Screens
+import HomeScreen from './screens/HomeScreen';
+import SearchScreen from './screens/SearchScreen';
+import LibraryScreen from './screens/LibraryScreen';
+
+type IconName = keyof typeof Ionicons.glyphMap;
+
+//Basic tab icons
+const TAB_ICONS: Record<string, [IconName, IconName]> = {
+  Home: ['home', 'home-outline'],
+  Search: ['search', 'search-outline'],
+  Library: ['library', 'library-outline'],
+  Premium: ['star', 'star-outline'],
+  Create: ['add', 'add-outline'],
+};
+
+//Navigation setup
+const Tab = createBottomTabNavigator();
+
+//Empty placeholder for unsupported buttons
+const Placeholder = () => null;
+
+//Tabs component for bottom navigation
+function Tabs() {
+  const insets = useSafeAreaInsets();
+
   return (
-    <SafeAreaView style={styles.container}>
-      <View style={styles.buttonContainer}>
-        <Text style={styles.userIcon}></Text>
-        <Text style={styles.selectedButton}>All</Text>
-        <Text style={styles.button}>Music</Text>
-        <Text style={styles.button}>Podcasts</Text>
-        <Text style={styles.button}>Audiobooks</Text>
-      </View>
-      <LatestListenList/>
-      <WeeklySoundtracks/>
-      <StatusBar style="auto" />
-      <Button onPress={() => Alert.alert('Alert', 'Alert Button pressed')} title="Alert" />
-    </SafeAreaView>
+    <Tab.Navigator
+      screenOptions={({ route }) => ({
+        headerShown: false,
+        tabBarActiveTintColor: colors.text,
+        tabBarInactiveTintColor: colors.subtext,
+        tabBarStyle: [
+          styles.tabBar,
+          { height: 64 + insets.bottom, paddingBottom: insets.bottom },
+        ],
+        tabBarLabelStyle: styles.tabLabel,
+        tabBarIcon: ({ color, focused }) => {
+          const icons = TAB_ICONS[route.name] ?? ['help-circle', 'help-circle-outline'];
+          
+          return <Ionicons name={focused ? icons[0] : icons[1]} size={26} color={color} />;
+        },
+      })}
+    >
+      <Tab.Screen name="Home" component={HomeScreen} />
+      <Tab.Screen name="Search" component={SearchScreen} />
+      <Tab.Screen name="Library" options={{ tabBarLabel: 'Your Library' }} component={LibraryScreen} />
+      <Tab.Screen name="Premium" component={Placeholder} listeners={{ tabPress: (e) => e.preventDefault() }} />
+      <Tab.Screen name="Create" component={Placeholder} listeners={{ tabPress: (e) => e.preventDefault() }} />
+
+    </Tab.Navigator>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#121212',
-    alignItems: 'center',
-    justifyContent: 'center',
+// Navigation theme to match app colors
+const navTheme = {
+  ...DarkTheme,
+  colors: {
+    ...DarkTheme.colors,
+    background: colors.bg,
   },
-  buttonContainer: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    width: '100%',
-    marginTop: -15,
-  },
-  userIcon: {
-    fontSize: 10,
-    backgroundColor: 'red',
-    height: 40,
-    paddingHorizontal: 20,
-    borderRadius: 30,
-  },
-  selectedButton: {
-    fontSize: 16,
-    color: 'black',
-    backgroundColor: '#1ED760',
-    padding:8,
-    paddingHorizontal: 14,
-    borderRadius: 30,
-    height: 40,
-  },
-  button: {
-    fontSize: 16,
-    color: 'white',
-    backgroundColor: '#333333',
-    padding:8,
-    paddingHorizontal: 14,
-    borderRadius: 30,
-    height: 40,
-  },
-});
+};
 
+// Main App component
+export default function App() {
+  return (
+    <SafeAreaProvider>
+      {/* Top safe area is handled here once, so screens don't need their own */}
+      <SafeAreaView style={styles.safe} edges={[]}>
+        <NavigationContainer theme={navTheme}>
+          <StatusBar style="light" />
+          <Tabs />
+        </NavigationContainer>
+      </SafeAreaView>
+    </SafeAreaProvider>
+  );
+}
+
+// Stylesheet
+const styles = StyleSheet.create({
+  safe: {
+    flex: 1,
+    backgroundColor: colors.bg,
+  },
+  tabBar: {
+    backgroundColor: colors.bg,
+    borderTopWidth: 0,
+    paddingTop: 8,
+  },
+  tabLabel: {
+    fontSize: 11,
+  },
+})
