@@ -287,3 +287,32 @@
 {"_e":"metro:client_log","_t":1797313184263,"level":"error","data":["Project is incompatible with this version of Expo Go\n\n• The installed version of Expo Go is for SDK 58.\n• The project you opened uses SDK 57.\n\nHow to fix this error\nEither upgrade this project to SDK 58 or install an older version of Expo Go that is compatible with your project.\n\nLearn how to upgrade to SDK 58. (https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/)\n\nLearn how to install Expo Go for SDK 57 (https://expo.dev/go?sdkVersion=57&platform=android&device=true)."]}
 {"_e":"metro:client_log","_t":1797313262170,"level":"error","data":["Project is incompatible with this version of Expo Go\n\n• The installed version of Expo Go is for SDK 58.\n• The project you opened uses SDK 57.\n\nHow to fix this error\nEither upgrade this project to SDK 58 or install an older version of Expo Go that is compatible with your project.\n\nLearn how to upgrade to SDK 58. (https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/)\n\nLearn how to install Expo Go for SDK 57 (https://expo.dev/go?sdkVersion=57&platform=android&device=true)."]}
 {"_e":"metro:client_log","_t":1797313308075,"level":"error","data":["Project is incompatible with this version of Expo Go\n\n• The installed version of Expo Go is for SDK 58.\n• The project you opened uses SDK 57.\n\nHow to fix this error\nEither upgrade this project to SDK 58 or install an older version of Expo Go that is compatible with your project.\n\nLearn how to upgrade to SDK 58. (https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/)\n\nLearn how to install Expo Go for SDK 57 (https://expo.dev/go?sdkVersion=57&platform=android&device=true)."]}
+{"_e":"root:init","_t":1797315983103,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1797315983105,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1797315983108,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1797315983559,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1797315984252,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1797315984719,"plugins":[]}
+{"_e":"metro:instantiate","_t":1797315989955,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"root:init","_t":1797316106567,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1797316106568,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1797316106572,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1797316106930,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1797316107445,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1797316107899,"plugins":[]}
+{"_e":"metro:instantiate","_t":1797316112905,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"root:init","_t":1797316300327,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1797316300329,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1797316300333,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1797316300783,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1797316301439,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1797316301904,"plugins":[]}
+{"_e":"metro:instantiate","_t":1797316306992,"atlas":false,"workers":17,"host":"::","port":8081}
+{"_e":"root:init","_t":1797316415938,"format":"v0-jsonl","version":"57.0.23"}
+{"_e":"env:mode","_t":1797316415939,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1797316415942,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1797316419975,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1797316420469,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"expo:dev-tools-plugin:load","_t":1797316420764,"plugins":[]}
+{"_e":"metro:instantiate","_t":1797316425511,"atlas":false,"workers":17,"host":"::","port":8082}
+{"_e":"metro:client_log","_t":1797316429543,"level":"error","data":["Project is incompatible with this version of Expo Go\n\n• The installed version of Expo Go is for SDK 58.\n• The project you opened uses SDK 57.\n\nHow to fix this error\nEither upgrade this project to SDK 58 or install an older version of Expo Go that is compatible with your project.\n\nLearn how to upgrade to SDK 58. (https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/)\n\nLearn how to install Expo Go for SDK 57 (https://expo.dev/go?sdkVersion=57&platform=android&device=true)."]}
