@@ -1,6 +1,8 @@
 // Imports
 import {View, Text, ScrollView, StyleSheet, useWindowDimensions } from 'react-native';
-import { colors } from '../theme';
+import { useMemo } from 'react';
+import { Colors } from '../theme';
+import { useTheme } from '../context/ThemeContext';
 
 // Item type object
 type WeeklySoundtrackItem = {
@@ -20,6 +22,11 @@ const weeklySoundtracks: WeeklySoundtrackItem[] = [
 
 // Weekly Soundtracks component
 export function WeeklySoundtracks() {
+    const { colors } = useTheme();
+    const styles = useMemo(() => makeStyles(colors), [colors]);
+    const { width } = useWindowDimensions();
+    const size = width * 0.4;
+
     return (
     <View style={styles.container}>
         <Text style={styles.sectionTitle}> Soundtrack your Tuesday afternoon</Text>
@@ -34,6 +41,9 @@ export function WeeklySoundtracks() {
 
 // Weekly Soundtrack card component
 function WeeklySoundtrack({ title, description, color, accent }: WeeklySoundtrackItem) {
+    const { colors } = useTheme();
+    const styles = useMemo(() => makeStyles(colors), [colors]);
+    
     const { width } = useWindowDimensions();
     const size = width * 0.4;
     
@@ -53,9 +63,9 @@ function WeeklySoundtrack({ title, description, color, accent }: WeeklySoundtrac
 }
 
 // Stylesheet
-const styles = StyleSheet.create({
+const makeStyles = (colors: Colors) => StyleSheet.create({
     container: {
-        marginTop: 48,
+        marginTop: 32,
     },
     sectionTitle: {
         color: colors.text,

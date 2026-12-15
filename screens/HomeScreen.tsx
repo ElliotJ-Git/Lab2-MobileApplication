@@ -4,19 +4,28 @@ import { StatusBar } from 'expo-status-bar';
 import { ScrollView, Text, View, Pressable, StyleSheet} from 'react-native';
 import { LatestListenList } from '../components/latestListenList';
 import { WeeklySoundtracks } from '../components/weeklySoundtracks';
-import { colors } from '../theme';
+import { useMemo } from 'react';
+import { Colors } from '../theme';
+import { useTheme } from '../context/ThemeContext';
+import { useNavigation } from '@react-navigation/native';
 
 // Filter options
 const FILTERS = ['All', 'Music', 'Podcasts', 'Audiobooks'];
 
 // HomeScreen component
 export default function HomeScreen() {
+  const { colors } = useTheme();
+  const styles = useMemo(() => makeStyles(colors), [colors]);
+
   const [active, setActive] = useState('All');
+  const navigation = useNavigation<any>();
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
       <View style={styles.header}>
-        <View style={styles.avatar}/>
+        <Pressable onPress={() => navigation.navigate('Profile')}>
+          <View style={styles.avatar}/>
+        </Pressable>
         {FILTERS.map((label) => (
           <Pressable key={label} onPress={() => setActive(label)} style={[styles.pill, active === label && styles.pillActive]}>
             <Text style={[styles.pillText, active === label && styles.pillTextActive]}>{label}</Text>
@@ -24,19 +33,17 @@ export default function HomeScreen() {
         ))}
       </View>
 
-      // Latest Listen and Weekly Soundtracks components
       <LatestListenList/>
       <WeeklySoundtracks/>
     </ScrollView>
   );
 }
 
-//Stylesheet
-const styles = StyleSheet.create({
+// Stylesheet
+const makeStyles = (colors: Colors) => StyleSheet.create({
   screen: {
     flex: 1,
     backgroundColor: colors.bg,
-    marginTop: 72,
   },
   content: {
     paddingHorizontal: 16,

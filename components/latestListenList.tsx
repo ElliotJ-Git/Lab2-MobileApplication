@@ -1,6 +1,8 @@
 // Imports
 import {View, Text, StyleSheet } from 'react-native';
-import { colors } from '../theme';
+import { useMemo } from 'react';
+import { Colors } from '../theme';
+import { useTheme } from '../context/ThemeContext';
 
 // Item type object
 type LatestListenItem = {
@@ -23,6 +25,8 @@ const LatestListenData: LatestListenItem[] = [
 
 // Latest Listen List component
 export function LatestListenList() {
+  const { colors } = useTheme();
+  const styles = useMemo(() => makeStyles(colors), [colors]);
   return (
     <View style={styles.container}>
       {LatestListenData.map((item) => (
@@ -34,6 +38,9 @@ export function LatestListenList() {
 
 // Latest Listen card component
 function LatestListen({ title, color }: LatestListenItem) {
+  const { colors } = useTheme();
+  const styles = useMemo(() => makeStyles(colors), [colors]);
+
   return (
     <View style={[styles.card]}>
       <View style={[styles.icon, { backgroundColor: color }]}/>
@@ -45,7 +52,7 @@ function LatestListen({ title, color }: LatestListenItem) {
 }
 
 // Stylesheet
-const styles = StyleSheet.create({
+const makeStyles = (colors: Colors) => StyleSheet.create({
   container: {
     marginTop: 16,
     flexDirection: 'row',
