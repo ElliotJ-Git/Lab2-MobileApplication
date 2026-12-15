@@ -7,7 +7,8 @@ import { WeeklySoundtracks } from '../components/weeklySoundtracks';
 import { useMemo } from 'react';
 import { Colors } from '../theme';
 import { useTheme } from '../context/ThemeContext';
-import { useNavigation } from '@react-navigation/native';
+
+import { ProfileButton } from '../components/profileButton';
 
 // Filter options
 const FILTERS = ['All', 'Music', 'Podcasts', 'Audiobooks'];
@@ -18,14 +19,11 @@ export default function HomeScreen() {
   const styles = useMemo(() => makeStyles(colors), [colors]);
 
   const [active, setActive] = useState('All');
-  const navigation = useNavigation<any>();
 
   return (
     <ScrollView style={styles.screen} contentContainerStyle={styles.content} showsVerticalScrollIndicator={false}>
       <View style={styles.header}>
-        <Pressable onPress={() => navigation.navigate('Profile')}>
-          <View style={styles.avatar}/>
-        </Pressable>
+        <ProfileButton />
         {FILTERS.map((label) => (
           <Pressable key={label} onPress={() => setActive(label)} style={[styles.pill, active === label && styles.pillActive]}>
             <Text style={[styles.pillText, active === label && styles.pillTextActive]}>{label}</Text>
@@ -54,13 +52,7 @@ const makeStyles = (colors: Colors) => StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
-  },
-  avatar: {
-    width: 36,
-    height: 36,
-    borderRadius: 18,
-    backgroundColor: colors.profile,
-    marginRight: 4,
+    margin: 4,
   },
   pill: {
     paddingHorizontal: 14,
