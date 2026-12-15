@@ -1,11 +1,15 @@
+// Imports
 import {View, Text, StyleSheet } from 'react-native';
+import { colors } from '../theme';
 
+// Item type object
 type LatestListenItem = {
   key: number;
   title: string;
   color: string;
 };
 
+// Latest Listen data
 const LatestListenData: LatestListenItem[] = [
   { key: 1, title: 'SPIT IN MY FACE! Radio', color: '#FDE54F' },
   { key: 2, title: 'daylist', color: '#255CAF' },
@@ -17,9 +21,10 @@ const LatestListenData: LatestListenItem[] = [
   { key: 8, title: 'Cobalt', color: '#85945D' },
 ];
 
+// Latest Listen List component
 export function LatestListenList() {
   return (
-    <View style={styles.latestListenContainer}>
+    <View style={styles.container}>
       {LatestListenData.map((item) => (
         <LatestListen key={item.key} title={item.title} color={item.color} />
       ))}
@@ -27,46 +32,45 @@ export function LatestListenList() {
   );
 }
 
+// Latest Listen card component
 function LatestListen({ title, color }: LatestListenItem) {
   return (
-    <View style={[styles.latestListenFormat]}>
-      <View style={[styles.latestListenIcon, { backgroundColor: color }]}/>
-      <Text style={[styles.latestListen]}> {title} </Text>
+    <View style={[styles.card]}>
+      <View style={[styles.icon, { backgroundColor: color }]}/>
+      <Text style={styles.title} numberOfLines={2}>
+        {title}
+        </Text>
     </View>
   );
 }
 
-
+// Stylesheet
 const styles = StyleSheet.create({
-    latestListenContainer: {
-    marginTop: 20,
+  container: {
+    marginTop: 16,
     flexDirection: 'row',
     flexWrap: 'wrap',
     justifyContent: 'space-between',
-    width: '100%',
   },
-  latestListen: {
-    fontSize: 16,
-    textAlign: 'center',
-    textAlignVertical: 'center',
-    flexWrap: 'wrap',
-    color: 'white',
-    backgroundColor: '#333333',
-    borderRadius: 10,
-    width: '70%',
-    },
-  latestListenFormat: {
-    backgroundColor: '#333333',    
-    borderRadius: 10,
-    height: '30%',
-    marginBottom: 10,
-    width: '48%',
+  card: {
+    width: '48.5%',
+    height: 56,
+    marginBottom: 8,
     flexDirection: 'row',
     alignItems: 'center',
+    backgroundColor: colors.title,
+    borderRadius: 6,
+    overflow: 'hidden',
   },
-  latestListenIcon: {
-    width: 50,
-    height: '100%',
-    borderRadius: 10,
+  icon: {
+    width: 56,
+    height: 56,
+  },
+  title: {
+    flex: 1,
+    color: colors.text,
+    fontSize: 13,
+    fontWeight: '700',
+    paddingHorizontal: 8,
   },
 });

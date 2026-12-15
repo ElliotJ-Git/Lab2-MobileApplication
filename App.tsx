@@ -1,4 +1,4 @@
-//Imports
+// Imports
 import React from 'react';
 import { StyleSheet } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
@@ -16,7 +16,7 @@ import LibraryScreen from './screens/LibraryScreen';
 
 type IconName = keyof typeof Ionicons.glyphMap;
 
-//Basic tab icons
+// Basic tab icons
 const TAB_ICONS: Record<string, [IconName, IconName]> = {
   Home: ['home', 'home-outline'],
   Search: ['search', 'search-outline'],
@@ -25,13 +25,13 @@ const TAB_ICONS: Record<string, [IconName, IconName]> = {
   Create: ['add', 'add-outline'],
 };
 
-//Navigation setup
+// Navigation setup
 const Tab = createBottomTabNavigator();
 
-//Empty placeholder for unsupported buttons
+// Empty placeholder for unsupported buttons
 const Placeholder = () => null;
 
-//Tabs component for bottom navigation
+// Tabs component for bottom navigation
 function Tabs() {
   const insets = useSafeAreaInsets();
 
@@ -76,8 +76,7 @@ const navTheme = {
 export default function App() {
   return (
     <SafeAreaProvider>
-      {/* Top safe area is handled here once, so screens don't need their own */}
-      <SafeAreaView style={styles.safe} edges={[]}>
+     <SafeAreaView style={styles.safe} edges={[]}>
         <NavigationContainer theme={navTheme}>
           <StatusBar style="light" />
           <Tabs />

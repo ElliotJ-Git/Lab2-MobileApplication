@@ -1,71 +1,100 @@
-import {View, Text, StyleSheet } from 'react-native';
+// Imports
+import {View, Text, ScrollView, StyleSheet, useWindowDimensions } from 'react-native';
+import { colors } from '../theme';
 
+// Item type object
 type WeeklySoundtrackItem = {
-  key: number;
-  color: string;
+    key: number;
+    title: string;
+    description: string;
+    color: string;
+    accent: string;
 };
 
+// Soundtrack data
 const weeklySoundtracks: WeeklySoundtrackItem[] = [
-    { key: 1, color: '#FDE54F' },
-    { key: 2, color: '#255CAF' },
-    { key: 3, color: '#7564E8' },
+    { key: 1, title: 'Chill Happy Mix', description: 'Chill Happy music for you. Also try pop, indie, easy listening and more.', color: '#1B2A41', accent: '#4a78b0' },
+    { key: 2, title: 'Alternative Pop Mix', description: 'Alternative Pop music for you. Also try indie, electro and more.', color: '#3D3200', accent: '#8a7410' },
+    { key: 3, title: 'Garage Mix', description: 'Garage music for you. Also try rock, punk and more.', color: '#0D2B55', accent: '#1a64d6' },
 ];
 
+// Weekly Soundtracks component
 export function WeeklySoundtracks() {
-  return (
-    <View style={styles.weeklyContainer}>
-        <Text style={styles.weeklySoundtracksTitle}> Soundtrack your Tuesday afternoon </Text>
-        <View style={styles.weeklySoundtracksContainer}>
+    return (
+    <View style={styles.container}>
+        <Text style={styles.sectionTitle}> Soundtrack your Tuesday afternoon</Text>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false}>
             {weeklySoundtracks.map((item) => (
-                <WeeklySoundtrack key={item.key} color={item.color} />
+                <WeeklySoundtrack key={item.key} title={item.title} description={item.description} color={item.color} accent={item.accent} />
             ))}
-        </View>
+        </ScrollView>
     </View>
   );
 }
 
-function WeeklySoundtrack({ color }: WeeklySoundtrackItem) {
-  return (
-    <View style={styles.soundtrackContainer}>
-        <Text style={[styles.weeklySoundtrackIcon, { backgroundColor: color }]}></Text>
-        <Text style={[styles.weeklySoundtrackDescription]}>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+// Weekly Soundtrack card component
+function WeeklySoundtrack({ title, description, color, accent }: WeeklySoundtrackItem) {
+    const { width } = useWindowDimensions();
+    const size = width * 0.4;
+    
+    return (
+    <View style={[styles.card, { width: size }]}>
+        <View style={[styles.art, { width: size, height: size, backgroundColor: color }]}>
+            <View style={[styles.titleWrap, { borderLeftColor: accent }]} >
+                <Text style={[styles.artTitle]}> {title} </Text>
+            </View>
+            <View style={[styles.strip, { backgroundColor: accent }]} />
+        </View>
+        <Text style={[styles.description]} numberOfLines={2}>
+            {description}
         </Text>
     </View>
-    );}
+    );
+}
 
+// Stylesheet
 const styles = StyleSheet.create({
-    weeklyContainer: {
-        marginTop: 140,
-        height: '40%',
-        flexDirection: 'column',
-        width: '100%',
-        alignItems: 'flex-start',
+    container: {
+        marginTop: 48,
     },
-    weeklySoundtracksTitle: {
-        fontSize: 20,
-        color: 'white',
+    sectionTitle: {
+        color: colors.text,
+        fontSize: 18,
+        fontWeight: '700',
+        letterSpacing: 0.5,
+        marginBottom: 14,
     },
-    weeklySoundtracksContainer: {
-    marginTop: 20,
-    flexDirection: 'row',
+    card: {
+        marginRight: 16,
     },
-    soundtrackContainer: {
-    flexDirection: 'column',
-    marginRight: 20,
-    overflow: 'hidden',
-    width: 180,
+    art: {
+        borderRadius: 6,
+        overflow: 'hidden',
+        justifyContent: 'flex-end',
     },
-    weeklySoundtrackIcon: {
-    height: 180,
-    width: 180,
-    borderRadius: 10,
+    titleWrap: {
+        paddingLeft: 14,
+        borderLeftWidth: 5,
+        marginBottom: 16,
+        width: '90%',
     },
-    weeklySoundtrackDescription: {
-    fontSize: 16,
-    textAlign: 'left',
-    textAlignVertical: 'top',
-    flexWrap: 'wrap',
-    color: 'white',
+    artTitle: {
+        color: colors.text,
+        fontSize: 16,
+        fontWeight: '700',
+        lineHeight: 22,
+        marginLeft: -6,
+    },
+    strip: {
+        position: 'absolute',
+        bottom: 0,
+        left: 0,
+        right: 0,
+        height: 6,
+    },
+    description: {
+        color: colors.description,
+        fontSize: 13,
+        marginTop: 8,
     },
 });
